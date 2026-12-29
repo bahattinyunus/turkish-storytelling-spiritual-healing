@@ -4,9 +4,6 @@
 
 # 📖 Hikaye Anlatıcılığı Rehberi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *Hikaye Anlatıcılığı Şifadır: Kelimelerin Simyası ile Ruhsal İyileşme ve Hakikat Arayışı*
 
 ![License](https://img.shields.io/badge/lisans-MIT-green?style=for-the-badge&logo=open-source-initiative)
